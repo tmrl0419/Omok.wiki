@@ -15,9 +15,9 @@
 2. 개발자 관점에서의 프로젝트 설명<BR>
   -자료구조 Array를 이용하여 바둑판 구현<BR>
   -프로젝트 구조<BR>
-  　　　　　　　　　Omok<BR>
-　　　　　　　　　Makefile<BR>
-　　　　　　　　　　main.c<BR>
+  　　　　　　　　　　Omok<BR>
+　　　　　　　　　　Makefile<BR>
+　　　　　　　　　　　main.c<BR>
 　　　　　　omokfunction.c conio.c<BR>
 　　　　　　　　omok.h   conio.h<BR>
            
