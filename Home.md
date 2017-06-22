@@ -21,7 +21,7 @@
 　　　　　　omokfunction.c conio.c<BR>
 　　　　　　　　omok.h   conio.h<BR>
            
-  -알고리즘 <BR>
+  -알고리즘 바둑판의 값의 변경을 통한 돌의 위치 확인 하고 그리고 승패 결정<BR>
   -기본기능 Reset, Exit, play 기능<BR>
   -추가기능 (예정)렌주룰, 타이머, GUI, AI<BR>
 ***
